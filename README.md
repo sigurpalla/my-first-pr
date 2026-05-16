@@ -1,6 +1,6 @@
 # my-first-pr
 
-A simple Python utillity for greting users.
+A simple Python utility for greeting users.
 
 ## Usage
 
@@ -8,8 +8,8 @@ A simple Python utillity for greting users.
 python greet.py Alice
 ```
 
-## Fetures
+## Features
 
 - Greets any name passed as an argument
-- Falls back to "World" if no name is provded
-- Prints a freindly message to the console
+- Falls back to "World" if no name is provided
+- Prints a friendly message to the console
